@@ -1,7 +1,7 @@
 # Klopf-Klopf 2026 · 2
 
-В основной ветке пока опубликована только [лицензия MIT](LICENSE). Исходных файлов для сборки и запуска здесь ещё нет.
+The default branch currently contains the [MIT license](LICENSE) and this overview. There is no application to build here yet.
 
-**[Инструкции для демонстрации реверсивного коридора](https://github.com/art9762/klopf-klopf-2026)** в репозитории Klopf-Klopf 2026.
+For the traffic simulation, see the **[Klopf-Klopf 2026 dashboard and setup guide](https://github.com/art9762/klopf-klopf-2026)**.
 
 © 2026 susus1432
